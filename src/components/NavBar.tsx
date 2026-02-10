@@ -16,7 +16,7 @@ export default function Navbar() {
         {/* Social media icons with links */}
         <div className="flex items-center gap-6">
           <a 
-            href="https://github.com/jeetnik" 
+            href="https://github.com/rkritik0110" 
             target="_blank" 
             rel="noopener noreferrer"
             className="hover:text-gray-300 transition-colors"
@@ -24,7 +24,7 @@ export default function Navbar() {
             <IconBrandGithub className="h-7 w-7 cursor-pointer" />
           </a>
           <a 
-            href="https://www.linkedin.com/in/saijeet-nikam" 
+            href="https://www.linkedin.com/in/ritiklinnkedin/" 
             target="_blank" 
             rel="noopener noreferrer"
             className="hover:text-gray-300 transition-colors"
@@ -32,7 +32,7 @@ export default function Navbar() {
             <IconBrandLinkedin className="h-7 w-7 cursor-pointer" />
           </a>
           <a 
-            href="https://x.com/nikamsaijeet" 
+            href="https://x.com/RITIKKUMAR1979" 
             target="_blank" 
             rel="noopener noreferrer"
             className="hover:text-gray-300 transition-colors"
